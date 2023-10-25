@@ -1,3 +1,5 @@
+> This page applies to version `0.1.0`
+
 ## Overview
 
 Speedtest is a very simple program designed for osu!standard players, which aims to test how well a player can hit streams in game. It is inspired by several similar and related programs, like keyoverlay (there are so many!) and some other speedtests (手速测试 etc.).

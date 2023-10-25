@@ -10,7 +10,7 @@ Speedtest is a very simple program designed for osu!standard players, which aims
 
 ## How to Use?
 
-All you need is to hit the bound keys as ***FAST*** and ***STEADY*** as possible. Speedtest will tell you the current KPS (Key Per Second), current BPM (in an "osu!" way) and more.
+All you need is to hit the bound keys as ***FAST*** and ***STEADY*** as possible. Speedtest will tell you the current KPS (Keys Per Second), current BPM (in an "osu!" way) and more.
 
 At any time you can click the **Reset** button to clear recorded maximum values.
 
@@ -24,3 +24,13 @@ These keys can not be bound:
 * `F12` : take a screenshot and save in the working directory (a feature brought by raylib)
 * `CTRL + F12` : start to record a gif. Press again to stop recording and save. (a feature brought by raylib)
 * `Caps Lock` : nothing special. Just a technical problem... (See [#13](https://github.com/purple4pur/minigame-raylib/issues/13) )
+
+## FAQ
+
+### What is "an osu! way" in calculating BPM?
+
+If you hit a key every 0.25s (average of 4 hits in 1 second), you get a BPM of 60.
+
+### Any new features?
+
+Sure! There's a todo list in [#4](https://github.com/purple4pur/minigame-raylib/issues/4) , also any new issue for enhancement/bug is always welcome! Feel free to open a new issue!

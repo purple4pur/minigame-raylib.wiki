@@ -4,6 +4,10 @@
 
 Speedtest is a very simple program designed for osu!standard players, which aims to test how well a player can hit streams in game. It is inspired by several similar and related programs, like keyoverlay (there are so many!) and some other speedtests (手速测试 etc.).
 
+## Download
+
+[Release](https://github.com/purple4pur/minigame-raylib/releases/tag/0.1.0)
+
 ## How to Use?
 
 All you need is to hit the bound keys as ***FAST*** and ***STEADY*** as possible. Speedtest will tell you the current KPS (Key Per Second), current BPM (in an "osu!" way) and more.

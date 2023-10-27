@@ -1,3 +1,5 @@
+**[[EN]](https://github.com/purple4pur/minigame-raylib/wiki/Homepage:-Speedtest) [简中]**
+
 > 本页内容适用于 `0.1.0` 版本
 
 ## 概览

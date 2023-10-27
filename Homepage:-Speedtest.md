@@ -1,3 +1,5 @@
+**[EN] [[简中]](https://github.com/purple4pur/minigame-raylib/wiki/%E4%B8%BB%E9%A1%B5%EF%BC%9ASpeedtest)**
+
 > This page applies to version `0.1.0`
 
 ## Overview
@@ -23,7 +25,7 @@ These keys can not be bound:
 * `ESC` : exit program immediately
 * `F12` : take a screenshot and save in the working directory (a feature brought by raylib)
 * `CTRL + F12` : start to record a gif. Press again to stop recording and save. (a feature brought by raylib)
-* `Caps Lock` : nothing special. Just a technical problem... (See [#13](https://github.com/purple4pur/minigame-raylib/issues/13) )
+* `CapsLock` : nothing special. Just a technical problem... (See [#13](https://github.com/purple4pur/minigame-raylib/issues/13) )
 
 ## FAQ
 

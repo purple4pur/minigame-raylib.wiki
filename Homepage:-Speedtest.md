@@ -8,7 +8,7 @@ Speedtest is a very simple program designed for osu!standard players, which aims
 
 ## Download
 
-[Release](https://github.com/purple4pur/minigame-raylib/releases/tag/0.1.0)
+[0.1.0 Release](https://github.com/purple4pur/minigame-raylib/releases/tag/0.1.0)
 
 ## How to Use?
 

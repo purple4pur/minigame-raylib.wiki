@@ -23,6 +23,7 @@ To change key bindings, click on the keycap icons (where the **Z** and **X** are
 These keys can not be bound:
 
 * `ESC` : exit program immediately
+* `Windows Key`: key for start menu
 * `F12` : take a screenshot and save in the working directory (a feature brought by raylib)
 * `CTRL + F12` : start to record a gif. Press again to stop recording and save. (a feature brought by raylib)
 * `CapsLock` : nothing special. Just a technical problem... (See [#13](https://github.com/purple4pur/minigame-raylib/issues/13) )

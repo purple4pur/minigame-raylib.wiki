@@ -23,6 +23,7 @@ Speedtest 是专为 osu! 标准模式玩家设计的小应用，用于测试玩�
 以下按键无法绑定为可用按键：
 
 * `ESC`：退出软件
+* `Windows`：打开开始菜单
 * `F12`：软件截屏，图片会保存在当前目录（raylib 自带功能）
 * `CTRL + F12`：开始录制 gif，再按一次可结束录制并保存（raylib 自带功能）
 * `CapsLock`：无特殊功能，目前有一些技术问题（详见 [#13](https://github.com/purple4pur/minigame-raylib/issues/13) ）
